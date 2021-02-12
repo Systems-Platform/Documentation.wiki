@@ -1,0 +1,1 @@
+Wikis are on right side
